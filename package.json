@@ -1,0 +1,33 @@
+{
+  "name": "@pipeworx/mcp-eu-ets-registry",
+  "version": "0.1.0",
+  "description": "eu-ets-registry: EU Emissions Trading System, verified emissions, free allocation and surrenders per installation and account holder, from the Union Registry public data (EU Transaction Log, DG CLIMA). Each call reads the published extracts; nothing is stored.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./tools.json": "./tools.json",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "mcp-eu-ets-registry": "bin/cli.js"
+  },
+  "files": ["bin/", "lib/", "tools.json", "server.json"],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["mcp", "mcp-server", "model-context-protocol", "pipeworx", "eu-ets-registry"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pipeworx-io/mcp-eu-ets-registry.git"
+  },
+  "mcpName": "io.github.pipeworx-io/eu-ets-registry",
+  "pipeworx": {
+    "mode": "gateway",
+    "slug": "eu-ets-registry",
+    "gatewaySlug": "eu-ets-registry",
+    "sourceHash": "v1-c54aa5f60d5c14854cdb24f4b4558aba2e519c6fcd5e3142dfacf519c042e0f2",
+    "sourceCommit": "284cb23d57a952e0f84c5f46c95557454636dfaa"
+  }
+}
